@@ -114,10 +114,12 @@ footer h2{margin-bottom:16px}
 /* colour option C */.news{background:var(--card);color:var(--ink)}.news .wrap{color:var(--soft)}.news b{color:var(--lime)}.press{background:var(--bg);color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.press blockquote{color:var(--lime)}.press figcaption{color:var(--soft)}
 .hires{display:block;cursor:zoom-in}.hires:hover img{opacity:.9}.dlhi{display:inline-block;margin-top:6px;color:var(--blue);font-weight:600;text-underline-offset:3px}.hinfo{color:#5b5f6b;font-size:13px}
 .pgrid img{cursor:zoom-in}#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}#lb::backdrop{background:rgba(14,17,25,.92)}#lb img{display:block;max-width:96vw;max-height:88vh;width:auto;height:auto;margin:auto}#lb p{color:#f1efe8;font-size:14px;text-align:center;margin:10px 0 0}#lb button{position:fixed;top:16px;right:20px;background:none;border:0;color:#f1efe8;font-size:32px;line-height:1;cursor:pointer}
+nav .navl{display:flex;gap:24px}nav .wrap>*{flex-shrink:0}
+@media(max-width:760px){nav .wrap{flex-wrap:wrap;gap:0 12px;padding:6px 0 0;overflow:visible}nav b{font-size:16px}nav a.dl{font-size:14px;padding:6px 12px}nav .navl{order:3;flex:1 1 100%;gap:20px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}nav .navl::-webkit-scrollbar{display:none}nav .navl a{padding:10px 0 12px}}
 </style>
 </head>
 <body>
-<nav aria-label="Sections"><div class="wrap"><b>Kinga Ötvös</b><a href="#watch">Watch</a><a href="#siren">Siren</a><a href="#live">Live</a><a href="#bio">Bio</a><a href="#photos">Photos</a><a href="#cv">CV</a><a href="#contact">Contact</a><a class="dl" href="pdf/Kinga_Otvos_press_kit.pdf" target="_blank" rel="noopener">Press kit PDF</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><b>Kinga Ötvös</b><div class="navl"><a href="#watch">Watch</a><a href="#siren">Siren</a><a href="#live">Live</a><a href="#bio">Bio</a><a href="#photos">Photos</a><a href="#cv">CV</a><a href="#contact">Contact</a></div><a class="dl" href="pdf/Kinga_Otvos_press_kit.pdf" target="_blank" rel="noopener">Press kit PDF</a></div></nav>
 
 <header class="hero">
   <img src="drag.jpg" alt="Kinga Ötvös in drag: pink ruffled headpiece, painted moustache, tiger-print jacket and black feather sleeves, against a wall of white roses" width="1600" height="1067">
