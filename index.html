@@ -140,7 +140,12 @@ nav.open .navl{display:flex;position:fixed;inset:0;z-index:-1;background:rgba(14
 nav.open .navl a{font-family:"Grenze Gotisch",Inter,serif;font-size:clamp(36px,6vw,56px);color:var(--ink);padding:2px 0}
 nav.open .navl a:hover{color:var(--lime)}
 @media(max-width:760px){nav .wrap{flex-wrap:nowrap;padding:0}nav .navl{order:0;margin:0;-webkit-mask-image:none}nav.open .navl{padding:0}}
-.hero{min-height:100vh;align-items:center;justify-content:center;text-align:center}
+.hero{min-height:100vh;align-items:flex-end;justify-content:center;text-align:center}
+.hero .wrap{padding-bottom:clamp(48px,8vh,96px)!important}
+.hero::before{background:linear-gradient(0deg,rgba(14,17,25,.92),rgba(14,17,25,.55) 45%,rgba(14,17,25,.25))!important}
+.live p,.siren p,.siren .sub{margin-inline:auto!important}
+.live .stages{max-width:60ch;margin-inline:auto}
+.siren .sub{max-width:36ch;font-size:22px;line-height:1.35}
 .hero::before{background:rgba(14,17,25,.55)}
 .hero>img{object-position:60% 30%}
 .hero .wrap{padding:0 24px}
@@ -148,7 +153,7 @@ nav.open .navl a:hover{color:var(--lime)}
 .hero p.lede{margin-inline:auto}
 .hero .out{margin:34px 0 0;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
 .hero .out a{color:var(--lime);text-underline-offset:5px}
-@media(max-width:700px){.hero{min-height:100svh;display:flex}.hero>img{position:absolute;height:100%;aspect-ratio:auto}.hero::before{display:block}}
+@media(max-width:700px){.hero{min-height:100svh;display:flex;align-items:flex-end}.hero>img{position:absolute;height:100%;aspect-ratio:auto}.hero::before{display:block}}
 .news{display:none}
 .vgrid{grid-template-columns:1fr;gap:56px}
 .vgrid figcaption,.note{text-align:center}
