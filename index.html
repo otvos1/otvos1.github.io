@@ -113,6 +113,7 @@ footer h2{margin-bottom:16px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* colour option C */.news{background:var(--card);color:var(--ink)}.news .wrap{color:var(--soft)}.news b{color:var(--lime)}.press{background:var(--bg);color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.press blockquote{color:var(--lime)}.press figcaption{color:var(--soft)}
 .hires{display:block;cursor:zoom-in}.hires:hover img{opacity:.9}.dlhi{display:inline-block;margin-top:6px;color:var(--blue);font-weight:600;text-underline-offset:3px}.hinfo{color:#5b5f6b;font-size:13px}
+.pgrid img{cursor:zoom-in}#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}#lb::backdrop{background:rgba(14,17,25,.92)}#lb img{display:block;max-width:96vw;max-height:88vh;width:auto;height:auto;margin:auto}#lb p{color:#f1efe8;font-size:14px;text-align:center;margin:10px 0 0}#lb button{position:fixed;top:16px;right:20px;background:none;border:0;color:#f1efe8;font-size:32px;line-height:1;cursor:pointer}
 </style>
 </head>
 <body>
@@ -210,8 +211,8 @@ footer h2{margin-bottom:16px}
 <section class="band light" id="photos"><div class="wrap">
   <h2>Press photos</h2>
   <div class="pgrid">
-    <figure><a class="hires" href="photos/Kinga_Otvos_portrait_Toth_Eszter_Emese.jpg" download="Kinga_Otvos_portrait_Toth_Eszter_Emese.jpg" aria-label="Download high-resolution photo"><img src="drag.jpg" alt="Kinga Ötvös in drag in front of white roses" loading="lazy" width="1600" height="1067"></a><figcaption>Photo: Tóth Eszter Emese<br><a class="dlhi" href="photos/Kinga_Otvos_portrait_Toth_Eszter_Emese.jpg" download="Kinga_Otvos_portrait_Toth_Eszter_Emese.jpg">Download high-res JPG</a> <span class="hinfo">4500 × 3000, 3.9 MB</span></figcaption></figure>
-    <figure><a class="hires" href="photos/Kinga_Otvos_live_Sziget_2026_Ladoczki_Balazs.jpg" download="Kinga_Otvos_live_Sziget_2026_Ladoczki_Balazs.jpg" aria-label="Download high-resolution photo"><img src="sziget.jpg" alt="Kinga Ötvös on stage at Sziget in a blue leopard jacket and sports shorts" loading="lazy" width="1600" height="1066"></a><figcaption>Live at Sziget 2026. Photo: Ladoczki Balázs · @szigetofficial &amp; @rockstarphotographers<br><a class="dlhi" href="photos/Kinga_Otvos_live_Sziget_2026_Ladoczki_Balazs.jpg" download="Kinga_Otvos_live_Sziget_2026_Ladoczki_Balazs.jpg">Download high-res JPG</a> <span class="hinfo">3500 × 2333, 3.3 MB</span></figcaption></figure>
+    <figure><img src="drag.jpg" alt="Kinga Ötvös in drag in front of white roses" loading="lazy" width="1600" height="1067"><figcaption>Photo: Tóth Eszter Emese<br><a class="dlhi" href="photos/Kinga_Otvos_portrait_Toth_Eszter_Emese.jpg" download="Kinga_Otvos_portrait_Toth_Eszter_Emese.jpg">Download high-res JPG</a> <span class="hinfo">4500 × 3000, 3.9 MB</span></figcaption></figure>
+    <figure><img src="sziget.jpg" alt="Kinga Ötvös on stage at Sziget in a blue leopard jacket and sports shorts" loading="lazy" width="1600" height="1066"><figcaption>Live at Sziget 2026. Photo: Ladoczki Balázs · @szigetofficial &amp; @rockstarphotographers<br><a class="dlhi" href="photos/Kinga_Otvos_live_Sziget_2026_Ladoczki_Balazs.jpg" download="Kinga_Otvos_live_Sziget_2026_Ladoczki_Balazs.jpg">Download high-res JPG</a> <span class="hinfo">3500 × 2333, 3.3 MB</span></figcaption></figure>
     <figure><img src="siren-cover.jpg" alt="Siren cover: Kinga Ötvös with swim fins on laundromat washing machines" loading="lazy" width="1200" height="1200"><figcaption>Siren cover<br>Photography, Creative &amp; Art Direction: Kincső Bede<br>Graphic Design, Creative &amp; Art Direction: J. Hunor Vári</figcaption></figure>
   </div>
   <div class="dlrow"><a class="btn" href="pdf/Kinga_Otvos_press_kit.pdf" target="_blank" rel="noopener">Download press kit PDF</a></div>
@@ -235,6 +236,7 @@ footer h2{margin-bottom:16px}
   <p class="small">Kinga Ötvös · post-opera drag</p>
 </div></footer>
 
+<dialog id="lb" aria-label="Photo"><button type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
 <script>
 {
   const st={l:'en',n:'150'};
@@ -256,6 +258,10 @@ footer h2{margin-bottom:16px}
   });
   show();
 }
+(function(){var d=document.getElementById('lb');if(!d||!d.showModal)return;var im=d.querySelector('img'),cap=d.querySelector('p');
+document.querySelectorAll('.pgrid img').forEach(function(i){i.tabIndex=0;i.setAttribute('role','button');function o(){im.src=i.currentSrc||i.src;im.alt=i.alt;var f=i.closest('figure').querySelector('figcaption');cap.textContent=f?f.childNodes[0].textContent:'';d.showModal();}
+i.addEventListener('click',o);i.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();o();}});});
+d.addEventListener('click',function(){d.close();});im.addEventListener('contextmenu',function(e){e.preventDefault();});})();
 </script>
 </body>
 </html>
