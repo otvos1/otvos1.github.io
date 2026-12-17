@@ -117,6 +117,7 @@ footer h2{margin-bottom:16px}
 nav .navl{display:flex;gap:24px}nav .wrap>*{flex-shrink:0}
 @media(max-width:760px){nav .wrap{flex-wrap:wrap;gap:0 12px;padding:6px 0 0;overflow:visible}nav b{font-size:16px}nav a.dl{font-size:14px;padding:6px 12px}nav .navl{order:3;flex:1 1 100%;gap:20px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}nav .navl::-webkit-scrollbar{display:none}nav .navl a{padding:10px 0 12px}}
 .news a.nl{text-decoration:underline;text-decoration-color:rgba(212,255,58,.45);text-underline-offset:4px}.news a.nl:hover{text-decoration-color:var(--lime)}
+.vf img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);filter:brightness(.9)}.vf .play{border:0;cursor:pointer}
 </style>
 </head>
 <body>
@@ -140,7 +141,7 @@ nav .navl{display:flex;gap:24px}nav .wrap>*{flex-shrink:0}
 <section class="band" id="watch"><div class="wrap">
   <h2>Watch</h2>
   <div class="vgrid">
-      <figure><div class="frame"><iframe src="https://player.vimeo.com/video/1154086639?dnt=1" title="Kinga Ötvös live performance" allow="fullscreen; picture-in-picture" loading="lazy"></iframe></div><figcaption>Live performance</figcaption></figure>
+      <figure><div class="frame vf" data-src="https://player.vimeo.com/video/1154086639?dnt=1&amp;autoplay=1"><img src="https://i.vimeocdn.com/video/2106272772-c60206a964f9566427a51ed3e0c9a1d43d0da7ae63e147e4630e43a34de4b609-d_1280x720" alt="Kinga Ötvös performing live in blue light, seen from behind" loading="lazy"><button type="button" class="play" aria-label="Play live performance video">▶</button></div><figcaption>Live performance</figcaption></figure>
       <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/pGv1OpO9FqM?rel=0" title="Kinga Ötvös in conversation" allow="fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe></div><figcaption>In conversation, after the show at NEXT Festival, Bratislava</figcaption></figure>
     </div>
 </div></section>
@@ -265,6 +266,7 @@ nav .navl{display:flex;gap:24px}nav .wrap>*{flex-shrink:0}
 document.querySelectorAll('.pgrid img').forEach(function(i){i.tabIndex=0;i.setAttribute('role','button');function o(){im.src=i.currentSrc||i.src;im.alt=i.alt;var f=i.closest('figure').querySelector('figcaption');cap.textContent=f?f.childNodes[0].textContent:'';d.showModal();}
 i.addEventListener('click',o);i.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();o();}});});
 d.addEventListener('click',function(){d.close();});im.addEventListener('contextmenu',function(e){e.preventDefault();});})();
+document.querySelectorAll('.vf').forEach(function(f){f.querySelector('.play').addEventListener('click',function(){var i=document.createElement('iframe');i.src=f.dataset.src;i.title='Kinga Ötvös live performance';i.allow='autoplay; fullscreen; picture-in-picture';f.innerHTML='';f.appendChild(i);});});
 </script>
 </body>
 </html>
