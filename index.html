@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kinga Ötvös press kit</title>
+<title>Kinga Ötvös press kit, simple trial</title>
 <meta name="claude:search" content="A clean one-page electronic press kit with modern gothic headings for a post-opera drag artist and their album Siren. Visitors watch and listen, read and copy bios in four languages and three lengths, see press photos, a CV and booking contacts, and download the press kit and technical rider as PDFs. Dark ink and off-white with a single vinyl-blue accent, set in one sans-serif, like a minimal artist EPK.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -118,10 +118,78 @@ nav .navl{display:flex;gap:24px}nav .wrap>*{flex-shrink:0}
 @media(max-width:760px){nav .wrap{flex-wrap:wrap;gap:0 12px;padding:6px 0 0;overflow:visible}nav b{font-size:16px}nav a.dl{font-size:14px;padding:6px 12px}nav .navl{order:3;flex:1 1 100%;gap:20px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}nav .navl::-webkit-scrollbar{display:none}nav .navl a{padding:10px 0 12px}}
 .news a.nl{text-decoration:underline;text-decoration-color:rgba(212,255,58,.45);text-underline-offset:4px}.news a.nl:hover{text-decoration-color:var(--lime)}
 .vf img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);filter:brightness(.9)}.vf .play{border:0;cursor:pointer}
+
+/* TRIAL: simple, one dark page */
+body{background:var(--bg)}
+.band{padding-block:clamp(72px,10vw,140px)}
+.band+.band,section.band,footer.band{border-top:1px solid var(--line)}
+.wrap{max-width:820px;text-align:center}
+h2{font-size:clamp(40px,5vw,64px);margin-bottom:36px}
+h3{text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+p{margin-inline:auto}
+.btn,.btn.ghost{border-radius:0;background:transparent;color:var(--ink);border:1.5px solid var(--ink);text-transform:uppercase;letter-spacing:.1em;font-size:14px;font-weight:600}
+.btn:hover{background:var(--ink);color:var(--dk)}
+.cta,.dlrow{justify-content:center}
+nav{background:linear-gradient(rgba(14,17,25,.92),rgba(14,17,25,0));backdrop-filter:none;position:fixed;inset:0 0 auto 0;padding-bottom:14px}
+nav .wrap{max-width:none;justify-content:space-between;overflow:visible}
+nav b{color:var(--ink);font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin:0}
+nav a.dl{display:none}
+.mbtn{background:var(--dk);color:var(--ink);border:1.5px solid var(--ink);font:600 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;cursor:pointer}
+nav .navl{display:none}
+nav.open .navl{display:flex;position:fixed;inset:0;z-index:-1;background:rgba(14,17,25,.98);flex-direction:column;align-items:center;justify-content:center;gap:8px}
+nav.open .navl a{font-family:"Grenze Gotisch",Inter,serif;font-size:clamp(36px,6vw,56px);color:var(--ink);padding:2px 0}
+nav.open .navl a:hover{color:var(--lime)}
+@media(max-width:760px){nav .wrap{flex-wrap:nowrap;padding:0}nav .navl{order:0;margin:0;-webkit-mask-image:none}nav.open .navl{padding:0}}
+.hero{min-height:100vh;align-items:center;justify-content:center;text-align:center}
+.hero::before{background:rgba(14,17,25,.55)}
+.hero>img{object-position:60% 30%}
+.hero .wrap{padding:0 24px}
+.hero p.nm{color:var(--ink);letter-spacing:.18em;text-transform:uppercase;font-size:14px}
+.hero p.lede{margin-inline:auto}
+.hero .out{margin:34px 0 0;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.hero .out a{color:var(--lime);text-underline-offset:5px}
+@media(max-width:700px){.hero{min-height:100svh;display:flex}.hero>img{position:absolute;height:100%;aspect-ratio:auto}.hero::before{display:block}}
+.news{display:none}
+.vgrid{grid-template-columns:1fr;gap:56px}
+.vgrid figcaption,.note{text-align:center}
+.frame{border-radius:0}
+.siren{background:var(--bg);color:var(--ink)}
+.siren .grid{grid-template-columns:1fr;justify-items:center;gap:40px}
+.siren figure{max-width:440px}
+.siren .sub{color:var(--lime)}
+.siren .btn{background:transparent;color:var(--ink)}
+.siren figcaption{opacity:1;color:var(--soft)}
+.bcm{text-align:left;background:var(--card);border-radius:0}
+.facts{text-align:left;border-color:var(--line)}.facts li{border-color:var(--line)}.facts li span{color:var(--soft)}
+.qgrid{grid-template-columns:1fr;gap:56px}
+.press blockquote{color:var(--ink);font-size:clamp(22px,2.4vw,30px)}
+.press{border:0}
+.live .grid{grid-template-columns:1fr;gap:48px}
+.live .big{color:var(--lime)}
+.biohead{flex-direction:column;align-items:center}
+.ctrls{justify-content:center}
+.seg{border-radius:0;background:transparent}.seg button{border-radius:0}.seg button[aria-pressed=true]{background:var(--ink);color:var(--dk)}
+.biobox{grid-template-columns:1fr;text-align:left}
+aside.meta{border:0;padding:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+aside.meta strong{display:none}aside.meta{font-size:0}aside.meta .btn{font-size:14px}#toast{font-size:14px}
+.light{background:var(--bg);color:var(--ink)}
+.pgrid{grid-template-columns:1fr;gap:56px}
+.pgrid img{border-radius:0}
+.pgrid figcaption,.light figcaption,.hinfo{color:var(--soft)}
+.dlhi{color:var(--lime)}
+.cv details summary{display:inline-flex;cursor:pointer;list-style:none}
+.cv details summary::-webkit-details-marker{display:none}
+.cv details[open] summary{margin-bottom:40px}
+.cvgrid{grid-template-columns:1fr;text-align:left}
+.cv h3{color:var(--soft)}
+footer{background:var(--bg);color:var(--ink)}
+footer .links{justify-content:center}footer .links a{color:var(--soft)}footer .links a:hover{color:var(--lime)}
+footer .small{color:var(--soft)}
+.mail{color:var(--lime)}
 </style>
 </head>
 <body>
-<nav aria-label="Sections"><div class="wrap"><b>Kinga Ötvös</b><div class="navl"><a href="#watch">Watch</a><a href="#siren">Siren</a><a href="#live">Live</a><a href="#bio">Bio</a><a href="#photos">Photos</a><a href="#cv">CV</a><a href="#contact">Contact</a></div><a class="dl" href="pdf/Kinga_Otvos_press_kit.pdf" target="_blank" rel="noopener">Press kit PDF</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><b>Kinga Ötvös</b><div class="navl" id="navl"><a href="#watch">Watch</a><a href="#siren">Siren</a><a href="#live">Live</a><a href="#bio">Bio</a><a href="#photos">Photos</a><a href="#cv">CV</a><a href="#contact">Contact</a><a href="#photos">Press kit</a></div><button type="button" class="mbtn" aria-expanded="false" aria-controls="navl">Menu</button></div></nav>
 
 <header class="hero">
   <img src="drag.jpg" alt="Kinga Ötvös in drag: pink ruffled headpiece, painted moustache, tiger-print jacket and black feather sleeves, against a wall of white roses" width="1600" height="1067">
@@ -130,6 +198,7 @@ nav .navl{display:flex;gap:24px}nav .wrap>*{flex-shrink:0}
     <h1>Post-opera drag.</h1>
     <p class="lede">An opera voice that changes gender live. Baroque arias, Balkan drag and electronics in one show.</p>
     <div class="cta"><a class="btn" href="#watch">Watch</a><a class="btn ghost" href="#contact">Booking</a></div>
+    <p class="out">New album <a href="#siren">Siren</a> out now</p>
   </div>
 </header>
 
@@ -222,10 +291,10 @@ nav .navl{display:flex;gap:24px}nav .wrap>*{flex-shrink:0}
   <div class="dlrow"><a class="btn" href="pdf/Kinga_Otvos_press_kit.pdf" target="_blank" rel="noopener">Download press kit PDF</a></div>
 </div></section>
 
-<section class="band cv" id="cv" style="border-top:1px solid var(--line)"><div class="wrap">
+<section class="band cv" id="cv" ><div class="wrap">
   <h2>Selected CV</h2>
-  <div class="cvgrid"><div><h3>Music theatre and performance</h3><ul class="cvl"><li><span>2026</span><div><b>DRAG! – The Opera</b><br>Shlomi Moto Wagner &amp; The House of Mazeltov, music Eloain Lovis Hübner, co-direction Heinrich Horwitz · performer<br><i>Ballhaus Ost, Berlin</i></div></li><li><span>2026</span><div><b>Siren / Ice Requiem</b><br>solo<br><i>Sophiensæle, Berlin</i></div></li><li><span>2026</span><div><b>Solo post-opera performance</b><br><i>Sziget Festival, Budapest</i></div></li><li><span>2026</span><div><b>Solo performance</b><br><i>OSTPOL Festival, Kulturbrauerei, Berlin</i></div></li><li><span>2025</span><div><b>Modern Mermates</b><br>by Simone Saftig, dir. Merle Zurawski · original score, live music, performer<br><i>Theater Baden-Baden</i></div></li><li><span>2025</span><div><b>Ice Requiem</b><br>solo<br><i>Sckruuk, Brussels</i></div></li><li><span>2025</span><div><b>Solo performance</b><br><i>Trafó, Budapest</i></div></li><li><span>2024</span><div><b>RÜBER</b><br>Nico Sauer, traffic opera · vocal acrobat<br><i>Münchener Biennale</i></div></li><li><span>2024</span><div><b>PROTO</b><br>with Admina &amp; Sofia Zadar<br><i>Rokolectiv × SHAPE+, CNDB, Bucharest</i></div></li><li><span>2024</span><div><b>Solo performance</b><br><i>NEXT Festival, Bratislava</i></div></li><li><span>2024</span><div><b>Live session</b><br><i>Sameheads, Berlin</i></div></li><li><span>2023, 2024</span><div><b>Site-specific programme</b><br><i>UH Fest, Budapest</i></div></li><li><span>2023</span><div><b>FLIPPER</b><br>Heinrich Horwitz · singer, performer<br><i>Ballhaus Ost, Berlin</i></div></li><li><span>2023</span><div><b>In Resonance</b><br>duo with Tímea Kovács, Interfonic · co-creator, composer, sound design<br><i>L1-est(ek) and DunaPart, Budapest</i></div></li><li><span>2022</span><div><b>Unzeitiger Gast</b><br>Andrej Koroliov, dir. Heinrich Horwitz, Decoder Ensemble · singer<br><i>Resonanzraum, Hamburg</i></div></li><li><span>2022</span><div><b>Hyäne Fischer – Das totale Musical</b><br>Haider, Jantschitsch, Engel · choir<br><i>Volksbühne, Berlin</i></div></li><li><span>2021–2025</span><div><b>Ich bin Vincent… / Ferdi und die Feuerwehr</b><br>Matthias Schönfeld · performer<br><i>Atze Musiktheater, Berlin</i></div></li><li><span>2021</span><div><b>A Life of Contradictions</b><br>Maura Morales &amp; Clemens Bechtel · dancer, performer<br><i>Humboldt Forum, Berlin</i></div></li><li><span>2019</span><div><b>If a Tree Were to Fall</b><br>with Adrian Ganea<br><i>Mirage Festival, Lyon · Tropisme, Montpellier</i></div></li><li><span>2019</span><div><b>99.6%</b><br>devised theatre, with Reactor<br><i>Thealter Festival, Szeged</i></div></li></ul></div><div><h3>Theatre</h3><ul class="cvl"><li><span>2013–2020</span><div><b>Ensemble actor</b><br>Nora in A Doll’s House (dir. Botond Nagy), Sweeney Todd, #swansong, The Blinds<br><i>Hungarian State Theatre, Cluj-Napoca</i></div></li></ul><h3>Film</h3><ul class="cvl"><li><span>2020</span><div><b>Treasure City</b><br>dir. Szabolcs Hajdu</div></li><li><span>2019</span><div><b>Koi No Yokan</b><br>short, dir. Szabolcs Sztercey</div></li></ul><h3>Releases</h3><ul class="cvl"><li><span>2026</span><div><b>Siren</b><br>album · blue vinyl LP April 2027<br><i>Bandcamp</i></div></li><li><span></span><div><b>Ice Requiem</b><br><i>Psihodrom Records</i></div></li><li><span></span><div><b>Fluid Oratorio</b><br><i>Psihodrom Records</i></div></li></ul><h3>Awards and residencies</h3><ul class="cvl"><li><span>2025</span><div><b>Scena.ro Award 2024</b><br>to Teatrul Postnațional Interfonic, of which Kinga is a member<br><i>Scena.ro performing arts magazine</i></div></li><li><span>2024/25</span><div><b>SHAPE+ artist</b></div></li><li><span>2023</span><div><b>New Audience Formation through Queer Cross-Genre Performances</b><br>artist lab with Shlomi Moto Wagner, Heinrich Horwitz &amp; The House of Mazeltov<br><i>Bundesweite Artist Labs, Fonds Darstellende Künste</i></div></li><li><span>2023</span><div><b>Flausen stipend</b><br><i>Theater Neben dem Turm, Marburg</i></div></li><li><span>2019</span><div><b>Halász Péter Award</b><br>for 99.6%</div></li><li><span>2019</span><div><b>Residency</b><br><i>L’Abri, Geneva</i></div></li></ul><h3>Education</h3><ul class="cvl"><li><span>2013–2016</span><div><b>Acting, BA</b><br><i>Babeș-Bolyai University, Cluj-Napoca</i></div></li><li><span>2008–2011</span><div><b>Classical Voice and Opera, BA</b><br><i>Gheorghe Dima Music Academy, Cluj-Napoca</i></div></li></ul></div></div>
-</div></section>
+  <details><summary class="btn">Show full CV</summary><div class="cvgrid"><div><h3>Music theatre and performance</h3><ul class="cvl"><li><span>2026</span><div><b>DRAG! – The Opera</b><br>Shlomi Moto Wagner &amp; The House of Mazeltov, music Eloain Lovis Hübner, co-direction Heinrich Horwitz · performer<br><i>Ballhaus Ost, Berlin</i></div></li><li><span>2026</span><div><b>Siren / Ice Requiem</b><br>solo<br><i>Sophiensæle, Berlin</i></div></li><li><span>2026</span><div><b>Solo post-opera performance</b><br><i>Sziget Festival, Budapest</i></div></li><li><span>2026</span><div><b>Solo performance</b><br><i>OSTPOL Festival, Kulturbrauerei, Berlin</i></div></li><li><span>2025</span><div><b>Modern Mermates</b><br>by Simone Saftig, dir. Merle Zurawski · original score, live music, performer<br><i>Theater Baden-Baden</i></div></li><li><span>2025</span><div><b>Ice Requiem</b><br>solo<br><i>Sckruuk, Brussels</i></div></li><li><span>2025</span><div><b>Solo performance</b><br><i>Trafó, Budapest</i></div></li><li><span>2024</span><div><b>RÜBER</b><br>Nico Sauer, traffic opera · vocal acrobat<br><i>Münchener Biennale</i></div></li><li><span>2024</span><div><b>PROTO</b><br>with Admina &amp; Sofia Zadar<br><i>Rokolectiv × SHAPE+, CNDB, Bucharest</i></div></li><li><span>2024</span><div><b>Solo performance</b><br><i>NEXT Festival, Bratislava</i></div></li><li><span>2024</span><div><b>Live session</b><br><i>Sameheads, Berlin</i></div></li><li><span>2023, 2024</span><div><b>Site-specific programme</b><br><i>UH Fest, Budapest</i></div></li><li><span>2023</span><div><b>FLIPPER</b><br>Heinrich Horwitz · singer, performer<br><i>Ballhaus Ost, Berlin</i></div></li><li><span>2023</span><div><b>In Resonance</b><br>duo with Tímea Kovács, Interfonic · co-creator, composer, sound design<br><i>L1-est(ek) and DunaPart, Budapest</i></div></li><li><span>2022</span><div><b>Unzeitiger Gast</b><br>Andrej Koroliov, dir. Heinrich Horwitz, Decoder Ensemble · singer<br><i>Resonanzraum, Hamburg</i></div></li><li><span>2022</span><div><b>Hyäne Fischer – Das totale Musical</b><br>Haider, Jantschitsch, Engel · choir<br><i>Volksbühne, Berlin</i></div></li><li><span>2021–2025</span><div><b>Ich bin Vincent… / Ferdi und die Feuerwehr</b><br>Matthias Schönfeld · performer<br><i>Atze Musiktheater, Berlin</i></div></li><li><span>2021</span><div><b>A Life of Contradictions</b><br>Maura Morales &amp; Clemens Bechtel · dancer, performer<br><i>Humboldt Forum, Berlin</i></div></li><li><span>2019</span><div><b>If a Tree Were to Fall</b><br>with Adrian Ganea<br><i>Mirage Festival, Lyon · Tropisme, Montpellier</i></div></li><li><span>2019</span><div><b>99.6%</b><br>devised theatre, with Reactor<br><i>Thealter Festival, Szeged</i></div></li></ul></div><div><h3>Theatre</h3><ul class="cvl"><li><span>2013–2020</span><div><b>Ensemble actor</b><br>Nora in A Doll’s House (dir. Botond Nagy), Sweeney Todd, #swansong, The Blinds<br><i>Hungarian State Theatre, Cluj-Napoca</i></div></li></ul><h3>Film</h3><ul class="cvl"><li><span>2020</span><div><b>Treasure City</b><br>dir. Szabolcs Hajdu</div></li><li><span>2019</span><div><b>Koi No Yokan</b><br>short, dir. Szabolcs Sztercey</div></li></ul><h3>Releases</h3><ul class="cvl"><li><span>2026</span><div><b>Siren</b><br>album · blue vinyl LP April 2027<br><i>Bandcamp</i></div></li><li><span></span><div><b>Ice Requiem</b><br><i>Psihodrom Records</i></div></li><li><span></span><div><b>Fluid Oratorio</b><br><i>Psihodrom Records</i></div></li></ul><h3>Awards and residencies</h3><ul class="cvl"><li><span>2025</span><div><b>Scena.ro Award 2024</b><br>to Teatrul Postnațional Interfonic, of which Kinga is a member<br><i>Scena.ro performing arts magazine</i></div></li><li><span>2024/25</span><div><b>SHAPE+ artist</b></div></li><li><span>2023</span><div><b>New Audience Formation through Queer Cross-Genre Performances</b><br>artist lab with Shlomi Moto Wagner, Heinrich Horwitz &amp; The House of Mazeltov<br><i>Bundesweite Artist Labs, Fonds Darstellende Künste</i></div></li><li><span>2023</span><div><b>Flausen stipend</b><br><i>Theater Neben dem Turm, Marburg</i></div></li><li><span>2019</span><div><b>Halász Péter Award</b><br>for 99.6%</div></li><li><span>2019</span><div><b>Residency</b><br><i>L’Abri, Geneva</i></div></li></ul><h3>Education</h3><ul class="cvl"><li><span>2013–2016</span><div><b>Acting, BA</b><br><i>Babeș-Bolyai University, Cluj-Napoca</i></div></li><li><span>2008–2011</span><div><b>Classical Voice and Opera, BA</b><br><i>Gheorghe Dima Music Academy, Cluj-Napoca</i></div></li></ul></div></div>
+</details></div></section>
 
 <footer class="band" id="contact"><div class="wrap">
   <h2>Booking, press and partners</h2>
@@ -268,5 +337,6 @@ i.addEventListener('click',o);i.addEventListener('keydown',function(e){if(e.key=
 d.addEventListener('click',function(){d.close();});im.addEventListener('contextmenu',function(e){e.preventDefault();});})();
 document.querySelectorAll('.vf').forEach(function(f){f.querySelector('.play').addEventListener('click',function(){var i=document.createElement('iframe');i.src=f.dataset.src;i.title=f.querySelector('img').alt;i.allow='autoplay; fullscreen; picture-in-picture';i.referrerPolicy='strict-origin-when-cross-origin';f.innerHTML='';f.appendChild(i);});});
 </script>
+<script>(function(){var n=document.querySelector('nav'),b=n.querySelector('.mbtn');b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'Close':'Menu';b.setAttribute('aria-expanded',o)});n.querySelectorAll('.navl a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.textContent='Menu';b.setAttribute('aria-expanded','false')})});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open'))b.click()})})();</script>
 </body>
 </html>
